@@ -43,27 +43,34 @@ TOTAL CBS                         R$  3,41
 ```
 PEDIDO DELIVERY — frete em linha única (errado)
 ------------------------------------------------
-Prato preparado                   R$ 45,00
-Coca-Cola 600ml                   R$  8,00
-Taxa de entrega (geral)           R$  7,00
+Regime específico
+  Prato preparado na cozinha      R$ 45,00
+  CBS 5,04%                       R$  2,27
+
+Regime geral
+  Coca-Cola 600ml                 R$  8,00
+  CBS 8,4%                        R$  0,67
+
+Taxa de entrega — sem separação por item
+  Frete total                     R$  7,00
+  CBS 8,4% sobre o total          R$  0,59
 ------------------------------------------------
-TOTAL                             R$ 60,00
-CBS 8,4% sobre tudo               R$  5,04
+TOTAL CBS                         R$  3,53
 ```
 
-A diferença por pedido é R$ 1,63. O restaurante pagou CBS sobre o frete do prato como se fosse regime geral, perdendo a redução que teria direito.
+A diferença por pedido é R$ 0,12. Parece pouco, mas o frete do prato preparado estava sendo tributado a 8,4% quando tinha direito à alíquota de 5,04%. O restaurante pagou CBS sobre um valor que não era o correto para aquele item.
 
 ## O Que Você Está Deixando de Aproveitar
 
-Para um restaurante com 600 pedidos de delivery por mês, ticket médio de R$ 60 e mix de 70% em pratos próprios:
+Para um restaurante com 600 pedidos de delivery por mês com esse perfil:
 
 | | Por pedido | Por mês | Por ano |
 |---|---|---|---|
 | CBS com frete separado por item | R$ 3,41 | R$ 2.046 | R$ 24.552 |
-| CBS com frete em linha única | R$ 5,04 | R$ 3.024 | R$ 36.288 |
-| **Diferença — crédito perdido** | **R$ 1,63** | **R$ 978** | **R$ 11.736** |
+| CBS com frete em linha única | R$ 3,53 | R$ 2.118 | R$ 25.416 |
+| **Diferença — crédito perdido** | **R$ 0,12** | **R$ 72** | **R$ 864** |
 
-São quase R$ 12.000 por ano que o restaurante deixa de aproveitar porque o frete não está alocado por item na nota fiscal.
+O impacto crescem conforme o volume de pedidos e o valor do frete. Para restaurantes com 2.000 pedidos por mês, a diferença passa de R$ 2.800 por ano apenas por esse ajuste de alocação do frete.
 
 ## Por Que o Sistema de PDV Não Faz Isso Automaticamente
 
