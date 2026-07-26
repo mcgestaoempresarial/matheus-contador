@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { getImprensa } from "@/lib/posts";
 import type { Metadata } from "next";
 
@@ -12,12 +13,25 @@ export const metadata: Metadata = {
 
 const WHATSAPP = "https://wa.me/5521967695979";
 
+const LOGO_IMGS: Record<string, { src: string; width: number; height: number }> = {
+  "Giro News": { src: "/imprensa-gironews.png", width: 160, height: 50 },
+  "Painel Diário": { src: "/imprensa-paineldiario.jpg", width: 160, height: 50 },
+  "Diário Indústria & Comércio": { src: "/imprensa-diarioinduscom.jpg", width: 160, height: 50 },
+};
+
+const LOGO_SVG: Record<string, React.ReactNode> = {
+  "YouTube": (
+    <svg height="22" viewBox="0 0 90 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M27.9727 3.12324C27.6435 1.89696 26.6768 0.930291 25.4505 0.601135C23.2186 0 14.2324 0 14.2324 0C14.2324 0 5.24651 0 3.01461 0.580484C1.81062 0.909639 0.821741 1.89831 0.492584 3.12459C0 5.35849 0 10 0 10C0 10 0 14.6615 0.492584 16.8768C0.821741 18.103 1.78842 19.0697 3.01461 19.3989C5.26872 20 14.2324 20 14.2324 20C14.2324 20 23.2186 20 25.4505 19.4195C26.6768 19.0904 27.6435 18.1237 27.9727 16.8974C28.4652 14.6615 28.4652 10.0121 28.4652 10.0121C28.4652 10.0121 28.4873 5.35849 27.9727 3.12324Z" fill="#FF0000"/>
+      <path d="M11.4162 14.2954L18.7989 9.99997L11.4162 5.70459V14.2954Z" fill="white"/>
+      <path d="M36.1014 10.4948C35.2678 10.0594 34.7006 9.42952 34.3776 8.60548C34.0546 7.78144 33.9263 6.64498 33.9263 5.2196V4.71284C33.9263 3.26584 34.0766 2.10776 34.3776 1.26209C34.7006 0.416421 35.2678 -0.213442 36.1014 -0.648808C36.935 -1.06255 38.0783 -1.28583 39.5313 -1.28583H40.2367C41.7118 -1.28583 42.877 -1.06255 43.7106 -0.648808C44.5442 -0.213442 45.1115 0.416421 45.4344 1.26209C45.7574 2.10776 45.9077 3.26584 45.9077 4.71284V5.2196C45.9077 6.64498 45.7574 7.80306 45.4344 8.60548C45.1115 9.42952 44.5442 10.0594 43.7106 10.4948C42.877 10.9302 41.7118 11.1535 40.2367 11.1535H39.5313C38.0783 11.1535 36.935 10.9302 36.1014 10.4948ZM42.8549 8.27087C43.2 7.63882 43.3723 6.62335 43.3723 5.23122V4.70176C43.3723 3.33126 43.2 2.33741 42.8549 1.68374C42.5099 1.03007 41.8706 0.714233 40.9592 0.714233H38.831C37.9196 0.714233 37.2803 1.03007 36.9352 1.68374C36.5902 2.33741 36.4179 3.33126 36.4179 4.70176V5.23122C36.4179 6.62335 36.5902 7.63882 36.9352 8.27087C37.2803 8.90291 37.9196 9.21875 38.831 9.21875H40.9592C41.8706 9.21875 42.5099 8.90291 42.8549 8.27087Z" fill="currentColor"/>
+    </svg>
+  ),
+};
+
 const LOGOS: Record<string, string> = {
-  "Giro News": "GIRO NEWS",
   "Portal Protagonistas do Brasil": "PROTAGONISTAS DO BRASIL",
   "Jornal dos Bairros": "JORNAL DOS BAIRROS",
-  "Painel Diário": "PAINEL DIÁRIO",
-  "YouTube": "YOUTUBE",
 };
 
 function formatData(d: string) {
@@ -126,14 +140,26 @@ export default function ImprensaPage() {
                       display: "flex", alignItems: "center", justifyContent: "center",
                       minHeight: 64,
                     }}>
-                      <span style={{
-                        fontFamily: "var(--font-cormorant), serif",
-                        fontSize: 13, fontWeight: 600, color: "#0f0f0f",
-                        letterSpacing: "1px", textAlign: "center", lineHeight: 1.3,
-                        textTransform: "uppercase",
-                      }}>
-                        {LOGOS[item.veiculo] ?? item.veiculo}
-                      </span>
+                      {LOGO_IMGS[item.veiculo] ? (
+                        <Image
+                          src={LOGO_IMGS[item.veiculo].src}
+                          alt={item.veiculo}
+                          width={LOGO_IMGS[item.veiculo].width}
+                          height={LOGO_IMGS[item.veiculo].height}
+                          style={{ objectFit: "contain", maxHeight: 44, width: "auto" }}
+                        />
+                      ) : LOGO_SVG[item.veiculo] ? (
+                        <div style={{ color: "#0f0f0f" }}>{LOGO_SVG[item.veiculo]}</div>
+                      ) : (
+                        <span style={{
+                          fontFamily: "var(--font-cormorant), serif",
+                          fontSize: 13, fontWeight: 600, color: "#0f0f0f",
+                          letterSpacing: "1px", textAlign: "center", lineHeight: 1.3,
+                          textTransform: "uppercase",
+                        }}>
+                          {LOGOS[item.veiculo] ?? item.veiculo}
+                        </span>
+                      )}
                     </div>
 
                     {/* TÍTULO + RESUMO */}
