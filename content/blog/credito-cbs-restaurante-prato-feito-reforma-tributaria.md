@@ -61,17 +61,15 @@ Usando estimativas ilustrativas para uma operação com faturamento de R$ 70.000
 
 Energia elétrica em nome do CNPJ: R$ 2.500 × 9,21% = R$ 230 de crédito por mês.
 
-Aluguel com nota fiscal com CBS destacado: R$ 6.000 × 9,21% = R$ 553 de crédito por mês.
-
 Comissão de plataforma destacada corretamente na nota: R$ 4.050 de comissão excluída da base de cálculo, gerando R$ 224 a menos de CBS sobre a venda.
 
-Somando créditos dos ingredientes (R$ 180), energia (R$ 230), aluguel (R$ 553) e exclusão da plataforma (R$ 224), o total chega a R$ 1.187 por mês abatidos do CBS.
+Somando créditos dos ingredientes (R$ 180), energia (R$ 230) e exclusão da plataforma (R$ 224), o total chega a R$ 634 por mês abatidos do CBS.
 
-CBS bruto sobre o faturamento: R$ 3.868. CBS efetivo após todos os créditos: R$ 2.681.
+CBS bruto sobre o faturamento: R$ 3.868. CBS efetivo após todos os créditos: R$ 3.234.
 
-Alíquota real sobre o faturamento: 3,83%.
+Alíquota real sobre o faturamento: 4,62%.
 
-Acima do Simples Nacional e próximo do Lucro Presumido. Para o restaurante de prato feito, a escolha do regime tributário e a organização dos créditos operacionais fazem toda a diferença.
+Acima do Simples Nacional e do Lucro Presumido. Para o restaurante de prato feito, a escolha do regime tributário e a organização dos créditos operacionais fazem toda a diferença.
 
 ## Comparação com Simples Nacional e Lucro Presumido
 
@@ -79,7 +77,7 @@ No Simples Nacional no teto da faixa de alimentação, a tributação era aproxi
 
 No Lucro Presumido, PIS e COFINS somavam 3,65% sem direito a crédito.
 
-Com CBS e créditos operacionais corretos, o restaurante de prato feito do exemplo chega a 3,83%. Diferente da hamburgueria e da pizzaria, quem trabalha majoritariamente com cesta básica tem menos crédito de entrada e precisa de mais atenção ao planejamento tributário.
+Com CBS e créditos operacionais corretos, o restaurante de prato feito do exemplo chega a 4,62%. Diferente da hamburgueria e da pizzaria, quem trabalha majoritariamente com cesta básica tem menos crédito de entrada e precisa de mais atenção ao planejamento tributário.
 
 ## Fornecedor no Simples Nacional não gera crédito de CBS
 
