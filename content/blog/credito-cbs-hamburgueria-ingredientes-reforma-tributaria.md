@@ -5,7 +5,7 @@ resumo: "Nem todo ingrediente do hambúrguer gera crédito de CBS. Entenda quais
 categoria: Reforma Tributária
 data: 2026-08-02
 autor: Matheus Contador
-destaque: false
+destaque: true
 ---
 
 A alíquota do CBS foi definida em 9,21% pela Receita Federal. Para hamburgueria, a redução de 40% do regime específico baixa para 5,526% sobre a venda. Mas o imposto real depende de quanto crédito você consegue abater — e isso começa no cardápio.
