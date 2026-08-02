@@ -40,7 +40,7 @@ CBS sobre a venda: R$ 45,00 × 5,526% = R$ 2,49.
 
 CBS efetivo só com ingredientes: R$ 2,49 menos R$ 0,87 = R$ 1,62 por lanche.
 
-## Energia e plataforma: os créditos de CBS que vão além do cardápio
+## Aluguel, energia e plataforma: os créditos de CBS que vão além do cardápio
 
 A conta não termina nos ingredientes. A hamburgueria também gera crédito sobre os custos operacionais.
 
@@ -48,15 +48,17 @@ Usando estimativas ilustrativas para uma operação com faturamento de R$ 90.000
 
 Energia elétrica em nome do CNPJ: R$ 3.000 × 9,21% = R$ 276 de crédito por mês.
 
+Aluguel com nota fiscal com CBS destacado: R$ 8.000 × 9,21% = R$ 737 de crédito por mês.
+
 Comissão iFood destacada corretamente na nota: R$ 8.100 de comissão excluída da base de cálculo, gerando R$ 447 a menos de CBS sobre a venda.
 
-Somando créditos dos ingredientes (R$ 1.740), energia (R$ 276) e exclusão da plataforma (R$ 447), o total chega a R$ 2.463 por mês abatidos do CBS.
+Somando créditos dos ingredientes (R$ 1.740), energia (R$ 276), aluguel (R$ 737) e exclusão da plataforma (R$ 447), o total chega a R$ 3.200 por mês abatidos do CBS.
 
-CBS bruto sobre o faturamento: R$ 4.973. CBS efetivo após todos os créditos: R$ 2.510.
+CBS bruto sobre o faturamento: R$ 4.973. CBS efetivo após todos os créditos: R$ 1.773.
 
-Alíquota real sobre o faturamento: 2,79%.
+Alíquota real sobre o faturamento: 1,97%.
 
-Próximo dos 2,30% do Simples Nacional e abaixo dos 3,65% do Lucro Presumido. Mas só para quem tem a operação fiscal organizada.
+Abaixo dos 2,30% do Simples Nacional. Abaixo dos 3,65% do Lucro Presumido. Mas só para quem tem a operação fiscal organizada.
 
 ## Queijo cheddar ou mussarela: uma decisão de cardápio com impacto tributário
 
@@ -74,7 +76,7 @@ No Simples Nacional no teto da faixa de alimentação, a tributação era aproxi
 
 No Lucro Presumido, PIS e COFINS somavam 3,65% sem direito a crédito.
 
-Com CBS, créditos de ingredientes e créditos operacionais todos corretos, a hamburgueria do exemplo chega a 2,79% de carga efetiva. Próximo do Simples Nacional e abaixo do Lucro Presumido.
+Com CBS, créditos de ingredientes e créditos operacionais todos corretos, a hamburgueria do exemplo chega a 1,97% de carga efetiva. Melhor do que os dois regimes anteriores.
 
 ## Fornecedor no Simples Nacional não gera crédito de CBS
 
@@ -88,7 +90,7 @@ Se a sua nota fiscal de venda não estiver com a segregação correta, o CBS é 
 
 Sem segregação correta na saída, sem redução de 40%. Sem nota do fornecedor com CBS destacado, sem crédito na entrada.
 
-Os dois erros juntos transformam uma alíquota efetiva de 2,79% em algo muito mais caro.
+Os dois erros juntos transformam uma alíquota efetiva de 1,97% em algo muito mais caro.
 
 ---
 

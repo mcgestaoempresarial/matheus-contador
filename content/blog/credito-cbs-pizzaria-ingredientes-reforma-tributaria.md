@@ -66,15 +66,17 @@ Usando estimativas ilustrativas para uma operação com faturamento de R$ 82.500
 
 Energia elétrica em nome do CNPJ: R$ 4.000 × 9,21% = R$ 368 de crédito por mês.
 
+Aluguel com nota fiscal com CBS destacado: R$ 7.000 × 9,21% = R$ 645 de crédito por mês.
+
 Comissão iFood destacada corretamente na nota: R$ 7.400 de comissão excluída da base de cálculo, gerando R$ 409 a menos de CBS sobre a venda.
 
-Somando créditos dos ingredientes (R$ 960), energia (R$ 368) e exclusão da plataforma (R$ 409), o total chega a R$ 1.737 por mês abatidos do CBS.
+Somando créditos dos ingredientes (R$ 960), energia (R$ 368), aluguel (R$ 645) e exclusão da plataforma (R$ 409), o total chega a R$ 2.382 por mês abatidos do CBS.
 
-CBS bruto sobre o faturamento: R$ 4.559. CBS efetivo após todos os créditos: R$ 2.822.
+CBS bruto sobre o faturamento: R$ 4.559. CBS efetivo após todos os créditos: R$ 2.177.
 
-Alíquota real sobre o faturamento: 3,42%.
+Alíquota real sobre o faturamento: 2,64%.
 
-Abaixo dos 3,65% do Lucro Presumido. Mas apenas com todos os créditos corretamente aproveitados.
+Próximo dos 2,30% do Simples Nacional e abaixo dos 3,65% do Lucro Presumido. Mas apenas com todos os créditos corretamente aproveitados.
 
 ## Comparação com Simples Nacional e Lucro Presumido
 
@@ -82,7 +84,7 @@ No Simples Nacional no teto da faixa de alimentação, a tributação era aproxi
 
 No Lucro Presumido, PIS e COFINS somavam 3,65% sem direito a crédito.
 
-Com CBS e todos os créditos corretos, a pizzaria do exemplo chega a 3,42% de carga efetiva. O resultado final depende diretamente de quanto crédito operacional cada pizzaria consegue documentar corretamente.
+Com CBS e todos os créditos corretos, a pizzaria do exemplo chega a 2,64% de carga efetiva. O resultado final depende diretamente de quanto crédito operacional cada pizzaria consegue documentar corretamente.
 
 ## Fornecedor no Simples Nacional não gera crédito de CBS
 
