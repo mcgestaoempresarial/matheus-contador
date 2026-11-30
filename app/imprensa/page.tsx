@@ -20,6 +20,12 @@ const LOGO_IMGS: Record<string, { src: string; width: number; height: number }> 
 };
 
 const LOGO_SVG: Record<string, React.ReactNode> = {
+  "RedeTV!": (
+    <svg height="20" viewBox="0 0 120 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <text x="0" y="16" fontFamily="Arial, sans-serif" fontSize="15" fontWeight="700" fill="currentColor" letterSpacing="1">REDE</text>
+      <text x="52" y="16" fontFamily="Arial, sans-serif" fontSize="15" fontWeight="900" fill="#e30613" letterSpacing="0">TV!</text>
+    </svg>
+  ),
   "YouTube": (
     <svg height="22" viewBox="0 0 90 20" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M27.9727 3.12324C27.6435 1.89696 26.6768 0.930291 25.4505 0.601135C23.2186 0 14.2324 0 14.2324 0C14.2324 0 5.24651 0 3.01461 0.580484C1.81062 0.909639 0.821741 1.89831 0.492584 3.12459C0 5.35849 0 10 0 10C0 10 0 14.6615 0.492584 16.8768C0.821741 18.103 1.78842 19.0697 3.01461 19.3989C5.26872 20 14.2324 20 14.2324 20C14.2324 20 23.2186 20 25.4505 19.4195C26.6768 19.0904 27.6435 18.1237 27.9727 16.8974C28.4652 14.6615 28.4652 10.0121 28.4652 10.0121C28.4652 10.0121 28.4873 5.35849 27.9727 3.12324Z" fill="#FF0000"/>
@@ -215,13 +221,17 @@ export default function ImprensaPage() {
                       display: "inline-flex", alignItems: "center", justifyContent: "center",
                       alignSelf: "flex-start",
                     }}>
-                      <span style={{
-                        fontFamily: "var(--font-cormorant), serif",
-                        fontSize: 11, fontWeight: 600, color: "#0f0f0f",
-                        letterSpacing: "1px", textTransform: "uppercase",
-                      }}>
-                        {LOGOS[item.veiculo] ?? item.veiculo}
-                      </span>
+                      {LOGO_SVG[item.veiculo] ? (
+                        <div style={{ color: "#0f0f0f" }}>{LOGO_SVG[item.veiculo]}</div>
+                      ) : (
+                        <span style={{
+                          fontFamily: "var(--font-cormorant), serif",
+                          fontSize: 11, fontWeight: 600, color: "#0f0f0f",
+                          letterSpacing: "1px", textTransform: "uppercase",
+                        }}>
+                          {LOGOS[item.veiculo] ?? item.veiculo}
+                        </span>
+                      )}
                     </div>
                     <p style={{
                       fontFamily: "var(--font-cormorant), serif",
