@@ -1,7 +1,7 @@
 import Link from "next/link";
-import Image from "next/image";
 import { getImprensa } from "@/lib/posts";
 import type { Metadata } from "next";
+import MateriasLista from "./MateriasLista";
 
 export const revalidate = 3600;
 
@@ -13,13 +13,7 @@ export const metadata: Metadata = {
 
 const WHATSAPP = "https://wa.me/5521967695979";
 
-const LOGO_IMGS: Record<string, { src: string; width: number; height: number }> = {
-  "Giro News": { src: "/imprensa-gironews.png", width: 160, height: 50 },
-  "Painel Diário": { src: "/imprensa-paineldiario.jpg", width: 160, height: 50 },
-  "Diário Indústria & Comércio": { src: "/imprensa-diarioinduscom.jpg", width: 160, height: 50 },
-};
-
-const LOGO_SVG: Record<string, React.ReactNode> = {
+const LOGO_SVG_PODCAST: Record<string, React.ReactNode> = {
   "RedeTV!": (
     <svg height="20" viewBox="0 0 120 20" fill="none" xmlns="http://www.w3.org/2000/svg">
       <text x="0" y="16" fontFamily="Arial, sans-serif" fontSize="15" fontWeight="700" fill="currentColor" letterSpacing="1">REDE</text>
@@ -35,7 +29,7 @@ const LOGO_SVG: Record<string, React.ReactNode> = {
   ),
 };
 
-const LOGOS: Record<string, string> = {
+const LOGOS_PODCAST: Record<string, string> = {
   "Portal Protagonistas do Brasil": "PROTAGONISTAS DO BRASIL",
   "Jornal dos Bairros": "JORNAL DOS BAIRROS",
 };
@@ -126,72 +120,7 @@ export default function ImprensaPage() {
             <p style={{ fontSize: 10, letterSpacing: "3px", textTransform: "uppercase", color: "#888", marginBottom: 40 }}>
               Matérias & entrevistas
             </p>
-            <div style={{ display: "flex", flexDirection: "column", gap: 1, background: "#e5e5e5", border: "1px solid #e5e5e5" }}>
-              {materias.map((item) => (
-                <a
-                  key={item.slug}
-                  href={item.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{ textDecoration: "none" }}
-                >
-                  <div style={{
-                    background: "#fff", padding: "32px",
-                    display: "grid", gridTemplateColumns: "200px 1fr auto",
-                    gap: 32, alignItems: "center",
-                  }}>
-                    {/* LOGO / VEÍCULO */}
-                    <div style={{
-                      border: "1px solid #e5e5e5", padding: "16px 20px",
-                      display: "flex", alignItems: "center", justifyContent: "center",
-                      minHeight: 64,
-                    }}>
-                      {LOGO_IMGS[item.veiculo] ? (
-                        <Image
-                          src={LOGO_IMGS[item.veiculo].src}
-                          alt={item.veiculo}
-                          width={LOGO_IMGS[item.veiculo].width}
-                          height={LOGO_IMGS[item.veiculo].height}
-                          style={{ objectFit: "contain", maxHeight: 44, width: "auto" }}
-                        />
-                      ) : LOGO_SVG[item.veiculo] ? (
-                        <div style={{ color: "#0f0f0f" }}>{LOGO_SVG[item.veiculo]}</div>
-                      ) : (
-                        <span style={{
-                          fontFamily: "var(--font-cormorant), serif",
-                          fontSize: 13, fontWeight: 600, color: "#0f0f0f",
-                          letterSpacing: "1px", textAlign: "center", lineHeight: 1.3,
-                          textTransform: "uppercase",
-                        }}>
-                          {LOGOS[item.veiculo] ?? item.veiculo}
-                        </span>
-                      )}
-                    </div>
-
-                    {/* TÍTULO + RESUMO */}
-                    <div>
-                      <p style={{
-                        fontFamily: "var(--font-cormorant), serif",
-                        fontSize: 20, color: "#0f0f0f", lineHeight: 1.25, marginBottom: 8,
-                      }}>{item.titulo}</p>
-                      {item.resumo && (
-                        <p style={{ fontSize: 13, color: "#888", lineHeight: 1.6 }}>{item.resumo}</p>
-                      )}
-                    </div>
-
-                    {/* DATA + LINK */}
-                    <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 12, flexShrink: 0 }}>
-                      <p style={{ fontSize: 11, color: "#aaa", whiteSpace: "nowrap" }}>{formatData(item.data)}</p>
-                      <span style={{
-                        fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase",
-                        color: "#0f0f0f", borderBottom: "1px solid #0f0f0f", paddingBottom: 1,
-                        whiteSpace: "nowrap",
-                      }}>Ler matéria →</span>
-                    </div>
-                  </div>
-                </a>
-              ))}
-            </div>
+            <MateriasLista materias={materias} />
           </div>
         </section>
       )}
@@ -221,15 +150,15 @@ export default function ImprensaPage() {
                       display: "inline-flex", alignItems: "center", justifyContent: "center",
                       alignSelf: "flex-start",
                     }}>
-                      {LOGO_SVG[item.veiculo] ? (
-                        <div style={{ color: "#0f0f0f" }}>{LOGO_SVG[item.veiculo]}</div>
+                      {LOGO_SVG_PODCAST[item.veiculo] ? (
+                        <div style={{ color: "#0f0f0f" }}>{LOGO_SVG_PODCAST[item.veiculo]}</div>
                       ) : (
                         <span style={{
                           fontFamily: "var(--font-cormorant), serif",
                           fontSize: 11, fontWeight: 600, color: "#0f0f0f",
                           letterSpacing: "1px", textTransform: "uppercase",
                         }}>
-                          {LOGOS[item.veiculo] ?? item.veiculo}
+                          {LOGOS_PODCAST[item.veiculo] ?? item.veiculo}
                         </span>
                       )}
                     </div>
