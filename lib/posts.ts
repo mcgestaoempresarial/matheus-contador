@@ -30,6 +30,7 @@ export type Imprensa = {
   link: string;
   tipo: string;
   resumo: string;
+  audiencia: number;
 };
 
 export function getPosts(): Post[] {
@@ -88,7 +89,11 @@ export function getImprensa(): Imprensa[] {
         link: data.link ?? "",
         tipo: data.tipo ?? "materia",
         resumo: data.resumo,
+        audiencia: data.audiencia ?? 0,
       };
     })
-    .sort((a, b) => (a.data > b.data ? -1 : 1));
+    .sort((a, b) => {
+      if (b.audiencia !== a.audiencia) return b.audiencia - a.audiencia;
+      return a.data > b.data ? -1 : 1;
+    });
 }
