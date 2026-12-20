@@ -130,7 +130,7 @@ export function getEdicoes(): Edicao[] {
         conteudo: content,
       };
     })
-    .sort((a, b) => b.numero - a.numero);
+    .sort((a, b) => a.numero - b.numero);
 }
 
 export function getEdicao(slug: string): Edicao | undefined {

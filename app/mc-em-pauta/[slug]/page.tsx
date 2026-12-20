@@ -33,8 +33,8 @@ export default async function EdicaoPage({ params }: { params: Promise<{ slug: s
 
   const todas = getEdicoes();
   const idx = todas.findIndex((x) => x.slug === slug);
-  const anterior = todas[idx + 1];
-  const proxima = todas[idx - 1];
+  const anterior = todas[idx - 1];
+  const proxima = todas[idx + 1];
   const cadernos = getCadernos(e.conteudo);
 
   const jsonLd = {
