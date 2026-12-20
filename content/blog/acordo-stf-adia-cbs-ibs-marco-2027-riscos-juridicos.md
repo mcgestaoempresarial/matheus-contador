@@ -72,7 +72,7 @@ A cláusula 10.1 prevê efeitos para todos (erga omnes), nos limites da decisão
 
 Não desmonte o que já foi parametrizado. Até a homologação, a data legal continua sendo 1º de janeiro de 2027.
 
-Vale ter um plano B nos sistemas, para o caso de PIS e Cofins seguirem por dois meses. O acordo não trata dos prazos de fechamento do Simples nem do inventário de estoque de 31/12/2026. Esses prazos seguem no calendário, e vale confirmar caso a caso.
+Vale ter um plano B nos sistemas, para o caso de PIS e Cofins seguirem por dois meses. O acordo não trata do inventário de estoque de 31/12/2026. Esse prazo segue no calendário, e vale confirmar caso a caso.
 
 Vamos atualizar o assunto assim que houver decisão do STF.
 

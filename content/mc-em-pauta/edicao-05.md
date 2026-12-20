@@ -30,7 +30,7 @@ O certificado de assinaturas, gerado em 19/12, registra apenas as quatro confede
 
 - Enquanto o STF não homologar, a data legal continua sendo 01/01/2027. Não desmontar a parametrização já feita.
 - Ter um plano B nos sistemas, para o caso de PIS e Cofins seguirem por dois meses.
-- O texto não trata do fechamento do Simples nem do inventário de estoque de 31/12/2026. Confirmar esses prazos caso a caso.
+- O texto não trata do inventário de estoque de 31/12/2026. Confirmar esse prazo caso a caso.
 - O resultado do referendo no plenário virtual (até 12h de 18/12) não está confirmado nas fontes oficiais consultadas.
 
 > Base legal: Instrumento de Acordo e Composição Judicial, cláusulas 1.2, 1.4, 1.6, 2.2, 2.5, 7.1 e 10.1; ADCT, arts. 125 a 130; EC 132/2023, art. 22; LC 214/2025, art. 542.
@@ -56,7 +56,6 @@ O certificado de assinaturas, gerado em 19/12, registra apenas as quatro confede
 
 | Data | O quê | Base |
 | --- | --- | --- |
-| 20/12/2026 | Simples: último dia para cancelar as opções de 2027 (domingo, sem prorrogação) | Res. CGSN 194/2026 |
 | 31/12/2026 | Inventário do estoque e corte dos saldos de PIS e Cofins para o PUC | LC 214/2025, arts. 378 e 381 |
 | 01/01/2027 | Data legal de início da CBS e do IBS, até decisão do STF | LC 214/2025 |
 | 28/02/2027 | Fim do regime de 2026, se o acordo for homologado | Acordo, cláusula 1.2 |
