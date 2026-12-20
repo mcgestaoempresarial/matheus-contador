@@ -1,7 +1,7 @@
 ---
-titulo: "Acordo no STF adia a CBS e o IBS para 1º de março de 2027: o que diz e quais os riscos jurídicos"
+titulo: "Acordo no STF adia a CBS e o IBS para 1º de março de 2027"
 slug: acordo-stf-adia-cbs-ibs-marco-2027-riscos-juridicos
-resumo: "Quatro confederações assinaram na noite de 18/12/2026 um acordo que adia a CBS, o IBS e o Imposto Seletivo para 1º de março de 2027. Ele ainda depende do STF. Veja o que o texto prevê e onde estão os pontos de atenção jurídicos."
+resumo: "Quatro confederações assinaram acordo que adia a CBS e o IBS para 1º/03/2027. Ele depende do STF. Veja o que prevê e os riscos jurídicos."
 categoria: Reforma Tributária
 data: 2026-12-20
 autor: Matheus Contador

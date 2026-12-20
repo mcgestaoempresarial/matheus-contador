@@ -1,7 +1,7 @@
 ---
 numero: 5
-titulo: "MC em Pauta nº 5: acordo no STF adia a CBS e o IBS para 1º de março de 2027, ainda sem homologação"
-resumo: "Quatro confederações assinaram em 18/12/2026 um acordo que adia a CBS, o IBS e o Imposto Seletivo para 01/03/2027 e mantém PIS, Cofins, IPI e IOF-Seguros em janeiro e fevereiro. O texto depende de homologação do STF e traz pontos de atenção jurídicos."
+titulo: "MC em Pauta nº 5: acordo no STF adia CBS e IBS para 1º/03/2027"
+resumo: "Acordo assinado em 18/12/2026 adia CBS, IBS e Imposto Seletivo para 01/03/2027. Depende do STF e traz pontos de atenção jurídicos."
 periodo: "Atualização de 20/12/2026 · ADIs 8.053 e 8.071"
 data: 2026-12-20
 pdf: ""
