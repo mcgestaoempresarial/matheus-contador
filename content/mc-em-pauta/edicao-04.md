@@ -1,10 +1,10 @@
 ---
-numero: 7
-titulo: "MC em Pauta nº 7: resumo da semana com CBS a 10,4% sem adiamento, escala 5x2 em vigor e Simples fechando 2027"
+numero: 4
+titulo: "MC em Pauta nº 4: resumo da semana com CBS a 10,4% sem adiamento, escala 5x2 em vigor e Simples fechando 2027"
 resumo: "A CBS começa em 01/01/2027 sem adiamento, a escala 5x2 vale desde 16/12/2026, o Simples fecha as escolhas de 2027 no domingo, o ajuste fiscal virou a Lei 15.588/2026 e o STF negou adiar CBS e IBS."
 periodo: "Resumo da semana de 14/12/2026 a 18/12/2026"
 data: 2026-12-18
-pdf: /mc-em-pauta/mc-em-pauta-edicao-07.pdf
+pdf: /mc-em-pauta/mc-em-pauta-edicao-04.pdf
 ---
 
 ## Caderno 01 · Reforma Tributária
@@ -274,7 +274,7 @@ CNA, CNC, CNT e CNS pediram adiar a cobrança integral da CBS para 90 dias depoi
 **Na prática**
 
 - Por ora, nada muda: CBS e IBS começam em 01/01/2027.
-- Seguir a parametrização dos clientes no calendário normal. O resultado do referendo sai na edição nº 8.
+- Seguir a parametrização dos clientes no calendário normal. O resultado do referendo sai na edição nº 5.
 
 > Base legal: CF, art. 150, III; EC 132/2023; LC 214/2025; ADIs 8.053 e 8.071.
 > Fonte: Conjur e Jota, 16/12/2026 e 17/12/2026 (resultado aguardando confirmação oficial do STF)
