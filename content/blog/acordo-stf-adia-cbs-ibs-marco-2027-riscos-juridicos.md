@@ -5,7 +5,7 @@ resumo: "Quatro confederações assinaram acordo que adia a CBS e o IBS para 1º
 categoria: Reforma Tributária
 data: 2026-12-20
 autor: Matheus Contador
-destaque: false
+destaque: true
 ---
 
 Na noite de 18 de dezembro de 2026, quatro confederações assinaram um acordo para adiar em dois meses o início da CBS, do IBS e do Imposto Seletivo. A data nova seria 1º de março de 2027.

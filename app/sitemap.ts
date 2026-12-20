@@ -49,6 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    { url: "https://mcgestaoempresarial.com.br/blog/todos", lastModified: new Date(), changeFrequency: "weekly" as const, priority: 0.6 },
     ...blogUrls,
     ...edicaoUrls,
   ];

@@ -28,7 +28,9 @@ export default function BlogPage() {
   const posts = getPosts();
   const imprensa = getImprensa();
   const destaque = posts.find((p) => p.destaque) ?? posts[0];
-  const demais = posts.filter((p) => p.slug !== destaque?.slug);
+  const demais = posts.filter((p) => p.slug !== destaque?.slug).slice(0, 5);
+  const totalPosts = posts.length;
+  const imprensaTop = imprensa.slice(0, 5);
 
   return (
     <main style={{ fontFamily: "var(--font-inter), sans-serif" }}>
@@ -164,6 +166,12 @@ export default function BlogPage() {
                 </Link>
               ))}
             </div>
+            <div style={{ textAlign: "center", marginTop: 32 }}>
+              <Link href="/blog/todos" style={{
+                fontSize: 11, letterSpacing: "2px", textTransform: "uppercase", color: "#0f0f0f",
+                textDecoration: "none", border: "1px solid #0f0f0f", padding: "14px 32px", display: "inline-block",
+              }}>Ver todos os {totalPosts} artigos →</Link>
+            </div>
           </div>
         </section>
       )}
@@ -182,7 +190,7 @@ export default function BlogPage() {
               Matheus na <em style={{ fontStyle: "italic" }}>mídia.</em>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: 1, background: "#e5e5e5", border: "1px solid #e5e5e5" }}>
-              {imprensa.map((item) => (
+              {imprensaTop.map((item) => (
                 <div key={item.slug} style={{
                   background: "#f7f7f5", padding: "24px 32px",
                   display: "flex", alignItems: "center", justifyContent: "space-between", gap: 24,
@@ -211,6 +219,12 @@ export default function BlogPage() {
                   </div>
                 </div>
               ))}
+            </div>
+            <div style={{ textAlign: "center", marginTop: 32 }}>
+              <Link href="/imprensa" style={{
+                fontSize: 11, letterSpacing: "2px", textTransform: "uppercase", color: "#0f0f0f",
+                textDecoration: "none", border: "1px solid #0f0f0f", padding: "14px 32px", display: "inline-block",
+              }}>Ver toda a imprensa →</Link>
             </div>
           </div>
         </section>

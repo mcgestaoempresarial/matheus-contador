@@ -1,0 +1,168 @@
+import Link from "next/link";
+import { getPosts } from "@/lib/posts";
+import type { Metadata } from "next";
+
+export const revalidate = 3600;
+
+export const metadata: Metadata = {
+  title: "Todos os artigos | Matheus Contador",
+  description:
+    "Todos os artigos do blog sobre contabilidade, Reforma Tributária, gestão e tributação. Escritório Matheus Contador, Rio de Janeiro."
+  ,alternates: { canonical: "/blog/todos" },
+};
+
+const WHATSAPP = "https://wa.me/5521967695979";
+
+function formatData(d: string) {
+  try {
+    return new Date(d).toLocaleDateString("pt-BR", {
+      day: "2-digit",
+      month: "long",
+      year: "numeric",
+    });
+  } catch {
+    return d;
+  }
+}
+
+export default function TodosPage() {
+  const posts = getPosts();
+  const demais = posts;
+
+  return (
+    <main style={{ fontFamily: "var(--font-inter), sans-serif" }}>
+      {/* NAV */}
+      <nav style={{
+        position: "fixed", top: 0, left: 0, right: 0, zIndex: 50,
+        background: "#0f0f0f", borderBottom: "1px solid #1a1a1a",
+      }}>
+        <div style={{
+          maxWidth: 1200, margin: "0 auto", padding: "0 32px",
+          height: 64, display: "flex", alignItems: "center", justifyContent: "space-between",
+        }}>
+          <Link href="/" style={{ display: "flex", alignItems: "center", gap: 12, textDecoration: "none" }}>
+            <div style={{
+              width: 36, height: 36, background: "#fff", flexShrink: 0,
+              display: "flex", alignItems: "center", justifyContent: "center",
+            }}>
+              <span style={{
+                fontFamily: "var(--font-cormorant), serif", fontSize: 13,
+                fontWeight: 500, color: "#0f0f0f", lineHeight: 1,
+                letterSpacing: "-0.5px", textAlign: "center",
+              }}>M<br />C</span>
+            </div>
+            <div>
+              <p style={{
+                fontFamily: "var(--font-cormorant), serif", fontSize: 13,
+                fontWeight: 400, color: "#fff", letterSpacing: "1px", lineHeight: 1.2, margin: 0,
+              }}>MATHEUS–CONTADOR</p>
+              <p style={{
+                fontSize: 9, letterSpacing: "2.5px", color: "#555",
+                textTransform: "uppercase", margin: 0, lineHeight: 1, marginTop: 2,
+              }}>Gestão Empresarial</p>
+            </div>
+          </Link>
+          <div style={{ display: "flex", gap: 32, alignItems: "center" }}>
+            <Link href="/#servicos" style={{ color: "#666", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>Serviços</Link>
+            <Link href="/#setores" style={{ color: "#666", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>Setores</Link>
+            <Link href="/blog" style={{ color: "#fff", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>Blog</Link>
+            <Link href="/imprensa" style={{ color: "#666", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>Imprensa</Link>
+            <Link href="/mc-em-pauta" style={{ color: "#666", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>MC em Pauta</Link>
+            <Link href="/ebook" style={{ color: "#fff", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none", border: "1px solid #2a2a2a", padding: "10px 16px" }}>Ebooks Grátis</Link>
+            <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" style={{
+              background: "#fff", color: "#0f0f0f", fontSize: 10, letterSpacing: "1.5px",
+              textTransform: "uppercase", padding: "10px 20px", textDecoration: "none", fontWeight: 500,
+            }}>Falar com especialista</a>
+          </div>
+        </div>
+      </nav>
+
+      {/* HEADER */}
+      <section style={{ background: "#0f0f0f", paddingTop: 120, paddingBottom: 64, paddingLeft: 32, paddingRight: 32 }}>
+        <div style={{ maxWidth: 1200, margin: "0 auto" }}>
+          <p style={{ fontSize: 10, letterSpacing: "4px", textTransform: "uppercase", color: "#555", marginBottom: 16 }}>
+            Blog
+          </p>
+          <h1 style={{
+            fontFamily: "var(--font-cormorant), serif",
+            fontSize: "clamp(40px, 6vw, 72px)", fontWeight: 300,
+            color: "#fff", lineHeight: 1, margin: 0,
+          }}>
+            Todos os <em style={{ fontStyle: "italic" }}>artigos.</em>
+          </h1>
+        </div>
+      </section>
+
+      <div style={{ maxWidth: 1200, margin: "0 auto", padding: "32px 32px 0", background: "#fff" }}>
+        <Link href="/blog" style={{ fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", color: "#0f0f0f", textDecoration: "none" }}>← Voltar ao blog</Link>
+      </div>
+      {/* DEMAIS POSTS */}
+      {demais.length > 0 && (
+        <section style={{ padding: "56px 32px 64px", background: "#fff" }}>
+          <div style={{ maxWidth: 1200, margin: "0 auto" }}>
+            <div style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(3, 1fr)",
+              gap: 1, background: "#e5e5e5", border: "1px solid #e5e5e5",
+            }}>
+              {demais.map((post) => (
+                <Link key={post.slug} href={`/blog/${post.slug}`} style={{ textDecoration: "none" }}>
+                  <div style={{
+                    background: "#fff", padding: "32px 28px",
+                    height: "100%", display: "flex", flexDirection: "column", gap: 12,
+                  }}>
+                    <p style={{
+                      fontSize: 10, letterSpacing: "2px", textTransform: "uppercase", color: "#aaa",
+                    }}>{post.categoria}</p>
+                    <h3 style={{
+                      fontFamily: "var(--font-cormorant), serif",
+                      fontSize: 20, fontWeight: 300, color: "#0f0f0f", lineHeight: 1.2, flex: 1,
+                    }}>{post.titulo}</h3>
+                    <p style={{ fontSize: 13, color: "#888", lineHeight: 1.7 }}>
+                      {post.resumo.slice(0, 100)}…
+                    </p>
+                    <p style={{ fontSize: 11, color: "#bbb", marginTop: 8 }}>{formatData(post.data)}</p>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* CTA */}
+      <section style={{ background: "#0f0f0f", padding: "64px 32px" }}>
+        <div style={{ maxWidth: 600, margin: "0 auto", textAlign: "center" }}>
+          <h2 style={{
+            fontFamily: "var(--font-cormorant), serif",
+            fontSize: "clamp(28px, 4vw, 44px)", fontWeight: 300,
+            color: "#fff", lineHeight: 1.1, marginBottom: 16,
+          }}>
+            Tem dúvidas sobre o seu <em style={{ fontStyle: "italic" }}>negócio?</em>
+          </h2>
+          <p style={{ fontSize: 14, color: "#666", lineHeight: 1.8, marginBottom: 32 }}>
+            Fale diretamente com nossa equipe.
+          </p>
+          <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" style={{
+            background: "#fff", color: "#0f0f0f", fontSize: 11,
+            letterSpacing: "2px", textTransform: "uppercase",
+            padding: "14px 32px", textDecoration: "none", fontWeight: 500,
+          }}>Falar no WhatsApp</a>
+        </div>
+      </section>
+
+      <footer style={{ background: "#0a0a0a", borderTop: "1px solid #1a1a1a", padding: "28px 32px" }}>
+        <div style={{
+          maxWidth: 1200, margin: "0 auto",
+          display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 16,
+        }}>
+          <p style={{ fontSize: 11, color: "#444" }}>© {new Date().getFullYear()} Matheus Contador Gestão Empresarial</p>
+          <Link href="/blog" style={{ fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", color: "#444", textDecoration: "none" }}>
+            Blog
+          </Link>
+          <p style={{ fontSize: 11, color: "#444" }}>Av. Rio Branco 173, sala 1102 · Rio de Janeiro</p>
+        </div>
+      </footer>
+    </main>
+  );
+}
