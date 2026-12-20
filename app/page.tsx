@@ -161,6 +161,9 @@ export default function Home() {
             <Link href="/imprensa" style={{ color: "#666", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>
               Imprensa
             </Link>
+            <Link href="/mc-em-pauta" style={{ color: "#666", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>
+              MC em Pauta
+            </Link>
             <Link href="/ebook" style={{ color: "#fff", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none", border: "1px solid #2a2a2a", padding: "10px 16px" }}>
               Ebooks Grátis
             </Link>

@@ -89,6 +89,7 @@ export default function ImprensaPage() {
             <Link href="/#setores" style={{ color: "#666", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>Setores</Link>
             <Link href="/blog" style={{ color: "#666", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>Blog</Link>
             <Link href="/imprensa" style={{ color: "#fff", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>Imprensa</Link>
+            <Link href="/mc-em-pauta" style={{ color: "#666", fontSize: 10, letterSpacing: "1.5px", textTransform: "uppercase", textDecoration: "none" }}>MC em Pauta</Link>
             <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" style={{
               background: "#fff", color: "#0f0f0f", fontSize: 10, letterSpacing: "1.5px",
               textTransform: "uppercase", padding: "10px 20px", textDecoration: "none", fontWeight: 500,

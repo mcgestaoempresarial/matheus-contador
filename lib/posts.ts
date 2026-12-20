@@ -97,3 +97,42 @@ export function getImprensa(): Imprensa[] {
       return a.data > b.data ? -1 : 1;
     });
 }
+
+export type Edicao = {
+  slug: string;
+  numero: number;
+  titulo: string;
+  resumo: string;
+  periodo: string;
+  data: string;
+  pdf: string;
+  conteudo: string;
+};
+
+const edicoesDir = path.join(process.cwd(), "content/mc-em-pauta");
+
+export function getEdicoes(): Edicao[] {
+  if (!fs.existsSync(edicoesDir)) return [];
+  return fs
+    .readdirSync(edicoesDir)
+    .filter((f) => f.endsWith(".md"))
+    .map((file) => {
+      const raw = fs.readFileSync(path.join(edicoesDir, file), "utf8");
+      const { data, content } = matter(raw);
+      return {
+        slug: file.replace(".md", ""),
+        numero: Number(data.numero),
+        titulo: data.titulo,
+        resumo: data.resumo,
+        periodo: data.periodo ?? "",
+        data: toDateStr(data.data),
+        pdf: data.pdf ?? "",
+        conteudo: content,
+      };
+    })
+    .sort((a, b) => b.numero - a.numero);
+}
+
+export function getEdicao(slug: string): Edicao | undefined {
+  return getEdicoes().find((e) => e.slug === slug);
+}
