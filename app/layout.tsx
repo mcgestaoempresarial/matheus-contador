@@ -18,7 +18,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Matheus Contador — Gestão Empresarial",
+  title: "Matheus Contador | Gestão Empresarial",
   description:
     "Escritório de contabilidade com atendimento em todo o território nacional. Especialistas em contabilidade, planejamento tributário e gestão empresarial. Rio de Janeiro.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     "folha de pagamento",
   ],
   openGraph: {
-    title: "Matheus Contador — Gestão Empresarial",
+    title: "Matheus Contador | Gestão Empresarial",
     description: "Contabilidade que entende o seu negócio. Atendimento em todo o Brasil.",
     locale: "pt_BR",
     type: "website",

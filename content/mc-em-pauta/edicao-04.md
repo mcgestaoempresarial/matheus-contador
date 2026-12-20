@@ -7,7 +7,7 @@ data: 2026-12-18
 pdf: /mc-em-pauta/mc-em-pauta-edicao-04.pdf
 ---
 
-## Caderno 01 · Reforma Tributária
+## Reforma Tributária: CBS, IBS e Imposto Seletivo
 
 ### CBS de 2027: alíquota de 10,4% e prazos de pagamento
 @ Senado, Receita Federal e CGIBS · 11/12/2026 a 16/12/2026
@@ -88,7 +88,7 @@ Duas regras da reforma que começam em 01/01/2027 e alcançam clientes fora do p
 > Base legal: LC 214/2025, arts. 114, § 1º, e 251; Decreto nº 12.955/2026, art. 494.
 > Fonte: Receita Federal, notícias de 14/12/2026 e 15/12/2026 · gov.br/receitafederal
 
-## Caderno 02 · Documentos Fiscais
+## Documentos fiscais e notas técnicas: NF-e, NFS-e e SPED
 
 ### NF-e e NFC-e: o que passou a valer na segunda-feira
 @ Em produção desde 14/12/2026
@@ -128,7 +128,7 @@ As regras de emissão estavam espalhadas entre Receita, Comitê Gestor, estados 
 > Base legal: LC 214/2025, art. 26; Ato Conjunto RFB/CGIBS nº 12/2026, arts. 23 e 33 a 35.
 > Fonte: Ato Conjunto RFB/CGIBS nº 12/2026, DOU de 14/12/2026; Receita Federal, 14/12/2026 · gov.br/receitafederal
 
-## Caderno 03 · Regimes Tributários
+## Regimes tributários: Simples Nacional, Lucro Presumido e Lucro Real
 
 ### Simples 2027: o que fecha neste domingo, 20/12/2026
 @ Receita Federal · 15/12/2026 e 16/12/2026
@@ -192,7 +192,7 @@ A Dirbi é a declaração mensal em que a empresa informa os incentivos, benefí
 > Base legal: IN RFB nº 2.353, de 30/11/2026; IN RFB nº 2.198/2024.
 > Fonte: Receita Federal, notícia de 17/12/2026 · gov.br/receitafederal
 
-## Caderno 04 · Folha de Pagamento e eSocial
+## Folha de pagamento e eSocial: regras e prazos
 
 ### Escala 5x2: 42 horas e dois repousos desde 16/12/2026
 @ STF, MTE e eSocial · 14/12/2026 a 16/12/2026
@@ -235,7 +235,7 @@ Na Edição nº 3 a data da DCTFWeb Anual ficou aguardando confirmação oficial
 > Base legal: IN RFB nº 2.237/2024; Lei nº 4.749/1965, art. 1º; NT eSocial S-1.3 nº 07/2026.
 > Fonte: Receita Federal, Agenda Tributária de dezembro de 2026; Portal do eSocial · gov.br
 
-## Caderno 05 · Regularização
+## Regularização fiscal: parcelamentos e transações
 
 ### Últimos dias para regularizar ICMS do RJ e débitos federais
 @ SEFAZ-RJ, PGE-RJ e PGFN · prazos de dezembro de 2026
@@ -257,7 +257,7 @@ O RJ abriu um programa de regularização de ICMS, inscrito ou não em dívida a
 > Base legal: LC RJ nº 234/2026; Decreto nº 50.569/2026; Resolução Conjunta SEFAZ/PGE nº 78/2026; Lei nº 13.988/2020.
 > Fonte: DOERJ de 02/12/2026 (SEFAZ-RJ e PGE-RJ); PGFN · fazenda.rj.gov.br · gov.br/pgfn
 
-## Caderno 06 · Jurisprudência da semana
+## Jurisprudência tributária da semana: STF e STJ
 
 ### Toffoli nega adiar a CBS e o IBS; plenário decide até hoje
 @ STF · ADIs 8.053 e 8.071 · decisão de 16/12/2026

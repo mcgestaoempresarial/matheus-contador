@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const e = getEdicao(slug);
   if (!e) return {};
   return {
-    title: `${e.titulo} — Matheus Contador`,
+    title: `${e.titulo} | Matheus Contador`,
     description: e.resumo,
     alternates: { canonical: `/mc-em-pauta/${e.slug}` },
   };

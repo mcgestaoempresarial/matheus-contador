@@ -6,7 +6,7 @@ import MateriasLista from "./MateriasLista";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Imprensa — Matheus Contador",
+  title: "Imprensa | Matheus Contador",
   description:
     "Matérias, entrevistas e participações em podcasts e veículos de comunicação. Matheus Contador Gestão Empresarial.",
 };

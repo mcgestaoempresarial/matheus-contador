@@ -7,7 +7,7 @@ data: 2026-12-10
 pdf: /mc-em-pauta/mc-em-pauta-edicao-01.pdf
 ---
 
-## Caderno 01 · Reforma Tributária
+## Reforma Tributária: CBS, IBS e Imposto Seletivo
 
 ### Senado fixa a CBS de 2027 em 10,5%
 @ 09/12/2026 · Senado Federal
@@ -50,7 +50,7 @@ Fazenda e Comitê Gestor do IBS revisaram os regulamentos dos dois tributos para
 > Base legal: Decreto 13.194/2026 (altera o Decreto 12.955/2026); Resolução CGIBS 23/2026 (altera a Resolução CGIBS 6/2026); LC 214/2025.
 > Fonte: Ministério da Fazenda, 02/12/2026 · gov.br/fazenda
 
-## Caderno 02 · Documentos Fiscais e Notas Técnicas
+## Documentos fiscais e notas técnicas: NF-e, NFS-e e SPED
 
 ### NF-e e NFC-e: o que entra em produção
 @ Radar de notas técnicas
@@ -85,7 +85,7 @@ A NT 009 adapta a NFS-e de padrão nacional ao IBS e à CBS. No Rio, a emissão 
 > Base legal: NT SE/CGNFS-e 009, aprovada pelo Ato Técnico Conjunto RFB/SUFIS/CGIBS 7/2026; LC 214/2025; Decreto Rio 56.921/2025.
 > Fonte: Receita Federal (07/12/2026) e Portal da NFS-e · gov.br/receitafederal · gov.br/nfse
 
-## Caderno 03 · Regimes Tributários
+## Regimes tributários: Simples Nacional, Lucro Presumido e Lucro Real
 
 ### Simples: fechamento de 2026 e virada para 2027
 @ Simples Nacional · Resolução CGSN 196/2026
@@ -128,7 +128,7 @@ A Lei 15.270/2025 criou a tributação mínima das altas rendas e a tributação
 > Base legal: Lei 15.270/2025; Lei 15.079/2024 e IN RFB 2.228/2024 (Adicional da CSLL).
 > Fonte: Receita Federal, 07 e 08/12/2026 · gov.br/receitafederal/noticias
 
-## Caderno 04 · Estadual e Municipal
+## Tributos estaduais e municipais: ICMS e ISS
 
 ### ICMS RJ: 95% de redução de juros e multas
 @ Rio de Janeiro · prazo correndo
@@ -153,7 +153,7 @@ O Estado do Rio criou um programa especial de regularização de débitos de ICM
 
 São Paulo e municípios: sem novidades oficiais no período.
 
-## Caderno 05 · Folha de Pagamento e eSocial
+## Folha de pagamento e eSocial: regras e prazos
 
 ### Fim da escala 6x1: 42 horas a partir de 16/12
 @ Vigência em 16/12/2026 · MTE e eSocial
@@ -188,7 +188,7 @@ A EC 141/2026 garante dois dias de repouso semanal remunerado e reduz a jornada 
 > Base legal: EC 141/2026; Lei 8.036/1990 (FGTS); Manual de Orientação do eSocial S-1.3.
 > Fonte: Portal do eSocial (documentação técnica) e MTE, FGTS Digital · gov.br/esocial · gov.br/trabalho-e-emprego
 
-## Caderno 06 · Regularização e Oportunidades
+## Regularização fiscal: parcelamentos e transações
 
 ### Transação ampliada e editais abertos
 @ 08/12/2026 · Receita Federal e PGFN

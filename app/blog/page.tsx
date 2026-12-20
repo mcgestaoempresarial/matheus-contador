@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Blog & Imprensa — Matheus Contador",
+  title: "Blog & Imprensa | Matheus Contador",
   description:
     "Artigos sobre contabilidade, tributação, gestão empresarial e novidades do mercado. Escritório Matheus Contador, Rio de Janeiro.",
 };

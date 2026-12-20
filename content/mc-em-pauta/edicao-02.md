@@ -7,7 +7,7 @@ data: 2026-12-11
 pdf: /mc-em-pauta/mc-em-pauta-edicao-02.pdf
 ---
 
-## Caderno 01 · Reforma Tributária
+## Reforma Tributária: CBS, IBS e Imposto Seletivo
 
 ### Publicada a Resolução SF nº 61/2026: CBS de 10,5% em 2027
 @ Atualização · DOU de 11/12/2026
@@ -30,7 +30,7 @@ O Senado aprovou o PRS 76/2026 em 09/12. A resolução foi promulgada em 10/12 e
 > Base legal: Resolução SF nº 61/2026; ADCT, arts. 127, parágrafo único, e 130; LC 214/2025, arts. 347, 349 e 472; Decreto 12.955/2026, art. 443.
 > Fonte: DOU de 11/12/2026, Seção 1 (Resolução nº 61/2026, conforme o sumário reproduzido); Senado Federal (PRS 76/2026) · in.gov.br · senado.leg.br
 
-## Caderno 02 · Documentos Fiscais e Notas Técnicas
+## Documentos fiscais e notas técnicas: NF-e, NFS-e e SPED
 
 ### NFS-e: IBS e CBS calculados na emissão
 @ Receita Federal e Ministério da Fazenda
@@ -53,7 +53,7 @@ O novo modelo da NFS-e de padrão nacional entrou em vigor em 07/12, com os grup
 > Base legal: LC 214/2025; NT SE/CGNFS-e 009 (leiaute 1.02).
 > Fonte: Receita Federal e Ministério da Fazenda, dezembro de 2026 · gov.br/receitafederal · gov.br/fazenda
 
-## Caderno 03 · Regimes Tributários
+## Regimes tributários: Simples Nacional, Lucro Presumido e Lucro Real
 
 ### Ajuste fiscal aprovado: o que vai à sanção
 @ PL 6.155/2026 · Congresso Nacional
@@ -77,7 +77,7 @@ O Senado aprovou o projeto em 10/12, com alterações. A Câmara concluiu a vota
 > Base legal: PL 6.155/2026 (aguardando sanção); Lei 7.689/1988 (CSLL).
 > Fonte: Agência Senado, 10 e 11/12/2026 · senado.leg.br
 
-## Caderno 04 · Folha de Pagamento e eSocial
+## Folha de pagamento e eSocial: regras e prazos
 
 ### Contagem regressiva: eSocial em 14/12 e jornada de 42 horas em 16/12
 @ Datas da folha que chegam na próxima semana
@@ -92,7 +92,7 @@ O Senado aprovou o projeto em 10/12, com alterações. A Câmara concluiu a vota
 > Base legal: EC 141/2026; Decreto 13.173/2026; NT eSocial S-1.3 07/2026 e 08/2026; Nota Orientativa FGTS Digital 13/2026.
 > Fonte: Portal do eSocial e Ministério do Trabalho e Emprego · gov.br/esocial · gov.br/trabalho-e-emprego
 
-## Caderno 05 · Jurisprudência da semana
+## Jurisprudência tributária da semana: STF e STJ
 
 ### STJ, Tema 1.362: IRPJ e CSLL sobre créditos judiciais
 @ 09/12/2026 · 1ª Seção · Tema repetitivo 1.362

@@ -7,7 +7,7 @@ data: 2026-12-20
 pdf: ""
 ---
 
-## Caderno 01 · Reforma Tributária
+## Reforma Tributária: CBS, IBS e Imposto Seletivo
 
 ### Acordo no STF adia a CBS e o IBS para 1º de março de 2027
 @ ADIs 8.053/DF e 8.071/DF · assinado em 18/12/2026 · aguardando homologação
@@ -36,7 +36,7 @@ O certificado de assinaturas, gerado em 19/12, registra apenas as quatro confede
 > Base legal: Instrumento de Acordo e Composição Judicial, cláusulas 1.2, 1.4, 1.6, 2.2, 2.5, 7.1 e 10.1; ADCT, arts. 125 a 130; EC 132/2023, art. 22; LC 214/2025, art. 542.
 > Fonte: Instrumento assinado em 18/12/2026 e certificado de assinaturas D4Sign de 19/12/2026; ADIs 8.053 e 8.071 (STF)
 
-## Caderno 02 · Pontos de atenção jurídicos
+## Acordo no STF: pontos de atenção jurídicos
 
 ### Onde o acordo pode ser questionado
 @ Riscos a acompanhar na decisão do STF

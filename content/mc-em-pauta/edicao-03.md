@@ -7,7 +7,7 @@ data: 2026-12-14
 pdf: /mc-em-pauta/mc-em-pauta-edicao-03.pdf
 ---
 
-## Caderno 01 · Reforma Tributária
+## Reforma Tributária: CBS, IBS e Imposto Seletivo
 
 ### CBS sai do beta e ganha APIs de apuração
 @ Receita Federal · 11/12/2026
@@ -29,7 +29,7 @@ Com a Resolução SF nº 61/2026 publicada em 11/12/2026, a CBS começa a ser co
 > Base legal: LC 214/2025, arts. 44 a 47; Decreto 12.955/2026; Resolução SF nº 61/2026.
 > Fonte: Receita Federal, notícias de 11/12/2026 · gov.br/receitafederal
 
-## Caderno 02 · Documentos Fiscais e Notas Técnicas
+## Documentos fiscais e notas técnicas: NF-e, NFS-e e SPED
 
 ### NF-e e NFC-e: o que passa a valer hoje
 @ Em produção a partir de 14/12/2026
@@ -50,7 +50,7 @@ Com a Resolução SF nº 61/2026 publicada em 11/12/2026, a CBS começa a ser co
 > Base legal: Ajuste SINIEF 07/2005 (NF-e); Ato Técnico Conjunto nº 14/2026.
 > Fonte: Portal Nacional da NF-e (aviso RFB/CGIBS de 12/11/2026) · nfe.fazenda.gov.br
 
-## Caderno 03 · Regimes Tributários
+## Regimes tributários: Simples Nacional, Lucro Presumido e Lucro Real
 
 ### Ajuste fiscal: sanção ou veto até 04/01/2027
 @ PL 6.155/2026 · Senado Federal
@@ -72,7 +72,7 @@ O projeto do ajuste fiscal foi aprovado pelo Congresso em 11/12/2026 e remetido 
 > Base legal: CF, art. 66, § 1º (prazo de 15 dias úteis para sanção ou veto); PL 6.155/2026.
 > Fonte: Senado Federal, tramitação do PL 6.155/2026, 11/12/2026 · senado.leg.br
 
-## Caderno 04 · Folha de Pagamento e eSocial
+## Folha de pagamento e eSocial: regras e prazos
 
 ### eSocial com novo leiaute e jornada de 42 horas na quarta
 @ Portal do eSocial · produção em 14/12/2026
@@ -94,7 +94,7 @@ A EC 141/2026 reduz a jornada máxima para 42 horas semanais a partir de 16/12/2
 > Base legal: EC 141/2026; NT eSocial S-1.3 nº 08/2026.
 > Fonte: Portal do eSocial, Nota Técnica S-1.3 nº 08/2026 · gov.br/esocial
 
-## Caderno 05 · Agenda Fiscal da semana
+## Agenda fiscal da semana: obrigações e vencimentos
 
 ### De 14/12 a 18/12/2026: folha, FGTS e 13º antecipados para sexta
 @ Semana de 14/12/2026 a 18/12/2026

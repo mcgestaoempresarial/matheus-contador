@@ -14,8 +14,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getPost(slug);
   if (!post) return {};
   return {
-    title: `${post.titulo} — Matheus Contador`,
+    title: `${post.titulo} | Matheus Contador`,
     description: post.resumo,
+    alternates: { canonical: `/blog/${post.slug}` },
+    openGraph: { title: post.titulo, description: post.resumo, type: "article", publishedTime: post.data },
   };
 }
 
@@ -130,12 +132,23 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) notFound();
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.titulo,
+    description: post.resumo,
+    datePublished: post.data,
+    author: { "@type": "Person", name: post.autor },
+    publisher: { "@type": "Organization", name: "Matheus Contador Gestão Empresarial" },
+    mainEntityOfPage: `https://www.mcgestaoempresarial.com.br/blog/${post.slug}`,
+  };
 
   const todos = getPosts();
   const relacionados = todos.filter((p) => p.slug !== slug).slice(0, 3);
 
   return (
     <main style={{ fontFamily: "var(--font-inter), sans-serif" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* NAV */}
       <nav style={{
         position: "fixed", top: 0, left: 0, right: 0, zIndex: 50,

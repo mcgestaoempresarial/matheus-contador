@@ -4,7 +4,7 @@ import { getEdicoes } from "@/lib/posts";
 import { Nav, Footer, WHATSAPP } from "./Chrome";
 
 export const metadata: Metadata = {
-  title: "MC em Pauta: boletim fiscal, tributário e trabalhista — Matheus Contador",
+  title: "MC em Pauta: boletim fiscal, tributário e trabalhista | Matheus Contador",
   description:
     "Boletim do Matheus Contador Gestão Empresarial com Reforma Tributária (CBS e IBS), documentos fiscais, regimes tributários, folha e eSocial, regularização e jurisprudência, sempre com base legal e fonte oficial.",
 };
